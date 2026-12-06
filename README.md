@@ -1,4 +1,4 @@
-# 💻 DecoLaptopRGB
+# 💻 DecoLaptopRGB (Created by AI)
 
 **DecoLaptopRGB** is a vanilla 3D resource pack for **Minecraft Java Edition 26.4+** that adds an animated RGB gaming laptop that you can open and close — **no mods required!**
 
