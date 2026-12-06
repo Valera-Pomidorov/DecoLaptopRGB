@@ -23,3 +23,4 @@
 *Created by **Valera-Pomidorov*** 🍅
 <img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/9a69e9e2-5346-49f2-80bd-3a785cfc2cb4" />
 
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/e8718381-2a99-4d1b-bc8f-30203ad1521a" />
