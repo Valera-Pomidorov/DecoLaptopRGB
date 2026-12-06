@@ -1,2 +1,24 @@
-# DecoLaptopRGB
-This resource pack adds animated 3D RGB laptops that can be opened and closed (Minecraft 26.4+, no mods required).
+# 💻 DecoLaptopRGB
+
+**DecoLaptopRGB** is a vanilla 3D resource pack for **Minecraft Java Edition 26.4+** that adds an animated RGB gaming laptop that you can open and close — **no mods required!**
+
+---
+
+## ✨ Features / Особенности
+* **Replaces / Заменяет:** Pale Oak Trapdoor (`minecraft:pale_oak_trapdoor` / Люк из бледного дуба).
+* **Interactive / Интерактивность:** Right-click to open and close the laptop lid (нажмите ПКМ, чтобы открыть или закрыть крышку ноутбука).
+* **Animated RGB / Анимированная подсветка:** Smooth rainbow RGB lighting along the screen bezel, chassis edges, and glowing Creeper logo on the lid.
+* **Detailed Screen / Детализированный экран:** Dark-themed code editor (IDE) with syntax highlighting and a detailed keyboard with touchpad.
+* **4-Way Placement / Поворот в 4 стороны:** Automatically faces you when placed on a desk.
+
+---
+
+## 📥 Installation / Установка
+1. Go to **[Releases](../../releases)** on the right and download `DecoLaptopRGB-26.4.zip` (or `Compot_Laptop_RGB_Border_26.4.zip`).
+2. Move the `.zip` file into your `.minecraft/resourcepacks` folder (**do not unzip it**).
+3. Open Minecraft → **Options → Resource Packs**, move the pack to **Selected**, and click **Done**.
+
+---
+
+*Created by **Valera-Pomidorov*** 🍅
+
