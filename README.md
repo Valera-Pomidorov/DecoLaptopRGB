@@ -14,7 +14,7 @@
 ---
 
 ## 📥 Installation / Установка
-1. Go to **[Releases](../../releases)** on the right and download `DecoLaptopRGB-26.4.zip` (or `Compot_Laptop_RGB_Border_26.4.zip`).
+1. Go to **[Releases](../../releases)** on the right and download `DecoLaptopRGB-26.4.zip` (or `Laptop_RGB_Border_26.4.zip`).
 2. Move the `.zip` file into your `.minecraft/resourcepacks` folder (**do not unzip it**).
 3. Open Minecraft → **Options → Resource Packs**, move the pack to **Selected**, and click **Done**.
 
